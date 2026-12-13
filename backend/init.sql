@@ -12,14 +12,6 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 -- ============================================
--- 1. СОЗДАНИЕ БАЗЫ ДАННЫХ
--- ============================================
-CREATE DATABASE IF NOT EXISTS `renthub`
-CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-
-USE `renthub`;
-
--- ============================================
 -- 2. ТАБЛИЦА ПОЛЬЗОВАТЕЛЕЙ (users)
 -- ============================================
 CREATE TABLE IF NOT EXISTS `users` (
@@ -146,11 +138,11 @@ CREATE TABLE IF NOT EXISTS `settings` (
   UNIQUE KEY `key` (`key`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
-INSERT INTO `users` (`id`, `username`, `password`, `email`, `role`, `tenant_name`, `tenant_description`, `city`, `is_active`) VALUES
+INSERT IGNORE INTO `users` (`id`, `username`, `password`, `email`, `role`, `tenant_name`, `tenant_description`, `city`, `is_active`) VALUES
 (1, 'admin-test', '$2a$12$Lmv/JZQEcEy0Nm0mBEsx3.XWp4LEvjnSLU5G.WJemuVWDQjk9Nf9W', 'admin@renthub.com', 'admin', 'Главный администратор', 'Основной администратор системы', 'Назрань', 1);
 
 -- Справочник городов и сёл Ингушетии
-INSERT INTO `locations` (`id`, `name`, `type`, `region`, `sort_order`) VALUES
+INSERT IGNORE INTO `locations` (`id`, `name`, `type`, `region`, `sort_order`) VALUES
 (1, 'Назрань', 'city', 'Ингушетия', 1),
 (2, 'Магас', 'city', 'Ингушетия', 2),
 (3, 'Карабулак', 'city', 'Ингушетия', 3),
@@ -166,8 +158,6 @@ INSERT INTO `locations` (`id`, `name`, `type`, `region`, `sort_order`) VALUES
 (13, 'Насыр-Корт', 'village', 'Ингушетия', 13),
 (14, 'Долаково', 'village', 'Ингушетия', 14),
 (15, 'Галашки', 'village', 'Ингушетия', 15);
-
-
 
 -- ============================================
 -- AUTO_INCREMENT
