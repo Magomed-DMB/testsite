@@ -1,0 +1,120 @@
+.about-page {
+  padding-bottom: 0;
+}
+
+.about-hero {
+  color: white;
+  padding: 60px 0 40px;
+  text-align: center;
+  background: linear-gradient(135deg,#ebf2fc,#fff2e8);
+}
+
+.about-main-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #194ecb;
+  text-align: center;
+  margin-bottom: 12px;
+  letter-spacing: -0.03em;
+}
+
+.about-title-text {
+  color: #f46c01;
+}
+
+.about-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 0;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-section {
+  padding: 60px 20px 80px;
+  background-color: var(--bg);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-large {
+  grid-column: span 3;
+}
+
+.card-medium {
+  grid-column: span 2;
+}
+
+.card-small {
+  grid-column: span 1;
+}
+
+.about-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 16px 0;
+}
+
+.about-card-desc {
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.6;
+  margin: 0;
+  text-align: justify;
+}
+
+.about-card-desc strong {
+  color: var(--accent);
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card-medium {
+    grid-column: span 1;
+  }
+  .card-large {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-main-title {
+    font-size: 2rem;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .card-medium, .card-small, .card-large {
+    grid-column: span 2;
+  }
+  .about-card {
+    padding: 24px;
+  }
+}

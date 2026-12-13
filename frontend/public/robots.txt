@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Sitemap: https://vayprokat.ru/sitemap.xml
+
+# Запрещаем индексацию админки
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /vaydb/

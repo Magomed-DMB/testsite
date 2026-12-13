@@ -1,0 +1,159 @@
+.rent-conditions {
+  padding-bottom: 0;
+}
+
+.rent-hero {
+  color: white;
+  padding: 40px 0 0;
+  text-align: center;
+}
+
+.rental-terms {
+  background-color: #f4f6f9;
+  padding: 0 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.terms-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.terms-main-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  text-align: center;
+  margin-bottom: 12px;
+  letter-spacing: -0.03em;
+}
+
+.terms-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.terms-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.terms-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(30, 58, 138, 0.05);
+}
+
+.card-large {
+  grid-column: span 2;
+}
+
+.card-medium {
+  grid-column: span 1;
+}
+
+.terms-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.wrapper-blue {
+  background-color: rgba(30, 58, 138, 0.08);
+  color: #1e3a8a;
+}
+
+.wrapper-orange {
+  background-color: rgba(255, 107, 0, 0.08);
+  color: #ff6b00;
+}
+
+.terms-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.terms-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 0 0 12px 0;
+}
+
+.terms-card-desc {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+.terms-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.terms-list-item {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 24px;
+}
+
+.terms-list-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  background-color: #ff6b00;
+  border-radius: 50%;
+}
+
+.terms-list-item span {
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+@media (max-width: 1024px) {
+  .terms-bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-large {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .terms-main-title {
+    font-size: 2.2rem;
+  }
+
+  .terms-bento-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card-large,
+  .card-medium{
+    grid-column: span 1;
+  }
+
+  .terms-card {
+    padding: 24px;
+  }
+}
