@@ -36,7 +36,7 @@ export default function CookieBanner({ onAccept }) {
   if (!isVisible) return null;
 
   return (
-    <div className="cookie-banner">
+    <!-- <div className="cookie-banner">
       <div className="cookie-banner__content">
         <div className="cookie-banner__text">
           <h3>Использование cookies</h3>
@@ -55,6 +55,6 @@ export default function CookieBanner({ onAccept }) {
           </button>
         </div>
       </div>
-    </div>
+    </div> -->
   );
 }
